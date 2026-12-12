@@ -19,7 +19,7 @@ window.addEventListener('DOMContentLoaded', () => {
     changeModalState(modalState);
     modals(modalState);
 
-    // Таби «Остекление балконов и лоджий» (п. 5 ТЗ) — клас active на посиланні
+    // Таби «Скління балконів і лоджій» (п. 5 ТЗ) — клас active на посиланні
     tabs({
         headerSelector: '.glazing_slider',
         itemSelector: '.glazing_block',
@@ -27,7 +27,7 @@ window.addEventListener('DOMContentLoaded', () => {
         activeClass: 'active'
     });
 
-    // Таби «Отделка» (п. 7 ТЗ) — клас after_click
+    // Таби «Оздоблення» (п. 7 ТЗ) — клас after_click
     tabs({
         headerSelector: '.decoration_slider',
         itemSelector: '.decoration_item',

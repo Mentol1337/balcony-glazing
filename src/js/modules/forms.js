@@ -9,9 +9,9 @@ import { resetModalState } from './changeModalState';
 const SERVER_URL = 'https://jsonplaceholder.typicode.com/posts';
 
 const message = {
-    loading: 'Загрузка...',
-    success: 'Спасибо! Скоро мы с вами свяжемся',
-    failure: 'Что-то пошло не так...'
+    loading: 'Завантаження...',
+    success: 'Дякуємо! Незабаром ми з вами зв’яжемося',
+    failure: 'Щось пішло не так...'
 };
 
 // Відправка даних. async/await — сучасний запис роботи з промісами

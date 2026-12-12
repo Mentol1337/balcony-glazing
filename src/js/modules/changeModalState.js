@@ -44,7 +44,7 @@ const changeModalState = (state) => {
             profiles.forEach((box, j) => {
                 box.checked = j === i ? checkbox.checked : false;
             });
-            state.profile = checkbox.checked ? (i === 0 ? 'Холодное' : 'Теплое') : undefined;
+            state.profile = checkbox.checked ? (i === 0 ? 'Холодне' : 'Тепле') : undefined;
         });
     });
 
